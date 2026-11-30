@@ -1,6 +1,6 @@
 FROM docker.io/alpine:3.24
 
-RUN apk add --no-cache \
+RUN apk upgrade --no-cache && apk add --no-cache \
       openldap \
       openldap-back-mdb \
       openldap-clients \
